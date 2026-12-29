@@ -7,7 +7,7 @@ export const EMAIL = "andresaftari@gmail.com";
 export const PHONE_LABEL = "+62 838 7099 2897";
 export const PHONE_HREF = "tel:+6283870992897";
 export const CV_PATH = "/Asset/cv/Andre_Saftari_CV.pdf";
-export const PORTRAIT_PATH = "/Asset/img/andre-portrait.png";
+export const PORTRAIT_PATH = "/Asset/img/andre-portrait.jpg";
 
 export const desktopNav: [string, string][] = [
   ["portfolio", "Work"],
@@ -52,13 +52,6 @@ export const sideProjects: SideProject[] = [
     image: "/Asset/img/projects/budgee.png",
     description:
       "A local-only, privacy-first iOS budgeting app built in Swift.",
-  },
-  {
-    title: "Stylens",
-    year: "Flutter · AI",
-    image: "/Asset/img/projects/stylens.png",
-    description:
-      "An AI-powered beauty and fashion mobile app for urban women in Indonesia, built with Flutter, MongoDB and Hive, with a multi-stage skin analysis pipeline.",
   },
 ];
 
