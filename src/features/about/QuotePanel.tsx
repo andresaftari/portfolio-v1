@@ -6,20 +6,24 @@ export function QuotePanel() {
       <span className="h-13.75 font-display text-[76px] font-normal leading-[1.02] text-[#ef3848] narrow:h-12.5 phone:text-[64px]">
         “
       </span>
+
       <blockquote className="z-1 my-6 text-[clamp(17px,1.8vw,27px)] font-normal leading-[1.4] tracking-[-0.035em] tablet:text-[21px] narrow:m-0 narrow:text-[23px] phone:text-[20px] phone:tracking-[-0.04em] tiny:text-[17px]">
         From concept
         <br className="narrow:hidden" />
         to clean code,
         <br className="narrow:hidden" />
+
         <em className="not-italic text-[#ffa4ac] narrow:block">
           to a product
           <br className="narrow:hidden" />
           people enjoy.
         </em>
       </blockquote>
+
       <span className="mb-10 -rotate-10 font-hand text-[42px] font-normal leading-[1.15] narrow:m-0 narrow:text-center narrow:text-[40px] phone:-rotate-12 phone:text-[27px] tiny:text-[24px]">
         Andre
       </span>
+
       <div className="mt-auto flex flex-col gap-3 text-[9px] leading-[1.7] narrow:hidden">
         LET’S BUILD
         <br />

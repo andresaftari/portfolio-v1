@@ -37,10 +37,12 @@ export function ExperienceRow({
         >
           {job.date}
         </span>
+
         <span className="narrow:col-start-1 phone:col-start-2">
           <h3 className="text-[17px] font-medium leading-normal tracking-[-0.04em] narrow:text-[16px] phone:text-[15px] tiny:text-[14px]">
             {job.title}
           </h3>
+
           <span className="mt-0.75 block text-[11px] text-muted phone:text-[10px] tiny:text-[9px]">
             {job.place}
           </span>
@@ -57,6 +59,7 @@ export function ExperienceRow({
           />
         )}
       </button>
+      
       <AnimatePresence initial={false}>
         {open && (
           <motion.div

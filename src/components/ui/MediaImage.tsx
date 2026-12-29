@@ -26,6 +26,7 @@ function MediaImageContent({
 }: MediaImageProps) {
   const [currentSrc, setCurrentSrc] = useState(src);
   const [failed, setFailed] = useState(!src);
+
   const remote = currentSrc?.startsWith("http") ?? false;
 
   const handleError = (): void => {
@@ -49,6 +50,7 @@ function MediaImageContent({
           <span className="font-display font-normal text-[64px] leading-[1.02] text-accent">
             A.
           </span>
+
           <span>Preview not available</span>
         </span>
       )}

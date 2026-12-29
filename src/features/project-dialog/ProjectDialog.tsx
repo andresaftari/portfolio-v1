@@ -23,9 +23,11 @@ export function ProjectDialog({ project, onClose }: ProjectDialogProps) {
   const ref = useRef<HTMLDivElement>(null);
   const enabled = useMotionEnabled();
   const [renderMode, setRenderMode] = useState<RenderMode>("final");
+
   const [shot, setShot] = useState(0);
   const info = resolveDialogMedia(project, shot, renderMode);
   const shotCount = project.renders?.length ?? 0;
+
   const showControls =
     project.type === "render" &&
     (info.availableModes.length > 0 || shotCount > 1);
@@ -58,6 +60,7 @@ export function ProjectDialog({ project, onClose }: ProjectDialogProps) {
           <span className={cn(eyebrow, "text-[10px] text-accent")}>
             {project.category} {project.year && ` / ${project.year}`}
           </span>
+
           <IconButton
             bordered={false}
             onClick={onClose}
@@ -66,6 +69,7 @@ export function ProjectDialog({ project, onClose }: ProjectDialogProps) {
             <X />
           </IconButton>
         </div>
+
         <DialogMedia key={info.embedMedia} project={project} info={info} />
         {showControls && (
           <RenderControls

@@ -20,12 +20,14 @@ export function Header() {
       if (e.key === "Escape") setMenuOpen(false);
     };
     window.addEventListener("keydown", onKey);
+
     return () => window.removeEventListener("keydown", onKey);
   }, []);
 
   return (
     <header className="sticky top-0 z-70 flex h-16.5 items-center justify-between gap-5 border-b border-line bg-[#090909f5] px-gutter narrow:h-15 phone:h-14 phone:gap-3">
       <Wordmark ariaLabel="Andre Saftari, home" />
+
       <nav
         className="ml-[7%] flex gap-8 tablet:ml-0 tablet:gap-6.25 narrow:gap-5 phone:hidden"
         aria-label="Main navigation"
@@ -56,12 +58,14 @@ export function Header() {
           {enabled ? <Pause size={13} /> : <Play size={13} />}
           <span>Motion {enabled ? "on" : "off"}</span>
         </button>
+
         <a
           className="flex min-h-11 items-center gap-3 text-[12px] narrow:hidden"
           href="#contact"
         >
           Let’s talk <ArrowUpRight size={16} className="text-accent" />
         </a>
+
         <IconButton
           bordered={false}
           className="min-[601px]:hidden"

@@ -32,12 +32,14 @@ export function About() {
           >
             02 / BEHIND THE CODE
           </span>
+          
           <h2 className="font-display text-[clamp(27px,3.55vw,55px)] font-normal leading-[1.17] tracking-[-0.01em] narrow:text-[29px] phone:text-[32px] phone:leading-[1.14] tiny:text-[28px]">
             CODE THAT WORKS.
             <br />
             PRODUCTS THAT <span className="text-accent">FEEL RIGHT.</span>
           </h2>
         </div>
+
         <p className="max-w-90 text-[14px] text-muted tablet:max-w-75 tablet:text-[12px] narrow:max-w-60 phone:max-w-full phone:leading-[1.8]">
           I’m Andre Saftari, a software engineer in Jakarta working remotely. I
           build front-end web and mobile products with React, Next.js, Flutter
@@ -45,6 +47,7 @@ export function About() {
           I lead a WordPress workstream.
         </p>
       </Reveal>
+
       <div className="grid grid-cols-[1.1fr_1.15fr_0.72fr] border-t border-line tablet:grid-cols-[1fr_1.1fr_0.75fr] narrow:grid-cols-2 phone:grid-cols-1">
         <FocusPanel />
         <ProcessPanel progress={scrollYProgress} />

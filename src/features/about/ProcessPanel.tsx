@@ -13,6 +13,7 @@ export function ProcessPanel({ progress }: { progress: MotionValue<number> }) {
       <Reveal>
         <h3 className={panelHeading}>FROM IDEA TO LAUNCH</h3>
       </Reveal>
+
       <div className="relative">
         <div className="absolute bottom-9 left-12 top-2.25 w-px bg-[#332326] tablet:left-9.5 phone:bottom-7 phone:left-10.5">
           <motion.div
@@ -29,11 +30,14 @@ export function ProcessPanel({ progress }: { progress: MotionValue<number> }) {
             <span className="font-display text-[20px] font-normal leading-[1.3] text-accent">
               {num}
             </span>
+
             <span className="relative mt-1.25 size-3.5 rounded-full border border-accent bg-ground after:absolute after:inset-1 after:rounded-full after:bg-accent" />
+            
             <div>
               <h4 className="mb-1 text-[12px] font-bold leading-normal">
                 {title}
               </h4>
+              
               <p className="max-w-65 text-[12px] leading-[1.65] text-muted tablet:text-[11px] phone:max-w-none phone:text-[12px] phone:leading-[1.7]">
                 {text}
               </p>

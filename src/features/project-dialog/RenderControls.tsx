@@ -51,9 +51,11 @@ export function RenderControls({
           >
             <ChevronLeft />
           </IconButton>
+
           <span className="whitespace-nowrap text-[9px]">
             SHOT {shot + 1} / {shotCount}
           </span>
+
           <IconButton
             aria-label="Next shot"
             onClick={() => onShot((shot + 1) % shotCount)}

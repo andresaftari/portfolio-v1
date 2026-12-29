@@ -47,9 +47,11 @@ export function PortfolioToolbar({
           </button>
         ))}
       </fieldset>
+
       <label className="flex max-w-41.25 items-center gap-2.25 text-muted tablet:w-full tablet:max-w-none tablet:border-t tablet:border-line phone:min-h-11">
         <Search size={15} />
         <span className="shrink-0 text-[10px] text-muted">Search</span>
+        
         <input
           className="min-h-11 w-full min-w-0 border-0 bg-transparent px-0.5 py-px text-[12px] text-ink placeholder:text-muted"
           aria-label="Search projects"
