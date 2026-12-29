@@ -15,10 +15,7 @@ export function Journey() {
   return (
     <section
       id="experience"
-      className={cn(
-        sectionWrap,
-        "pb-[50px] pt-12 narrow:py-[38px] phone:py-[30px]",
-      )}
+      className={cn(sectionWrap, "pb-12.5 pt-12 narrow:py-9.5 phone:py-7.5")}
     >
       <SectionHeading
         compact
@@ -35,7 +32,7 @@ export function Journey() {
           </a>
         }
       />
-      <div className="grid grid-cols-[1.65fr_1fr] gap-[65px] tablet:gap-[35px] narrow:grid-cols-[1.3fr_1fr] narrow:gap-[30px] phone:grid-cols-1">
+      <div className="grid grid-cols-[1.65fr_1fr] gap-16.25 tablet:gap-8.75 narrow:grid-cols-[1.3fr_1fr] narrow:gap-7.5 phone:grid-cols-1">
         <div>
           {experiences.map((job, i) => (
             <ExperienceRow

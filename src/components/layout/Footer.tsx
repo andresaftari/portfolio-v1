@@ -10,14 +10,14 @@ export async function Footer() {
   const year = new Date().getFullYear();
 
   return (
-    <footer className="mx-auto flex max-w-[1800px] items-center justify-between gap-[18px] px-gutter py-[23px] phone:flex-wrap phone:gap-x-[15px] phone:gap-y-[3px] phone:pb-[calc(17px_+_env(safe-area-inset-bottom,0px))] phone:pt-[17px]">
+    <footer className="mx-auto flex max-w-[1800px] items-center justify-between gap-4.5 px-gutter py-5.75 phone:flex-wrap phone:gap-x-3.75 phone:gap-y-0.75 phone:pb-[calc(17px+env(safe-area-inset-bottom,0px))] phone:pt-4.25">
       <Wordmark variant="footer" />
       <span className="text-[9px] text-muted phone:order-3 phone:basis-full phone:text-[8px] phone:leading-[1.8] phone:text-[#9f9799]">
         © {year} ANDRE SAFTARI. BUILT WITH CARE.
       </span>
-      <div className="flex gap-[10px] narrow:gap-[2px] phone:ml-auto">
+      <div className="flex gap-2.5 narrow:gap-0.5 phone:ml-auto">
         <a
-          className="flex h-11 w-11 items-center justify-center hover:text-accent narrow:w-[38px] phone:w-11"
+          className="flex h-11 w-11 items-center justify-center hover:text-accent narrow:w-9.5 phone:w-11"
           href={LINKEDIN_URL}
           target="_blank"
           rel="noopener noreferrer"
@@ -26,7 +26,7 @@ export async function Footer() {
           <LinkedinIcon size={17} />
         </a>
         <a
-          className="flex h-11 w-11 items-center justify-center hover:text-accent narrow:w-[38px] phone:w-11"
+          className="flex h-11 w-11 items-center justify-center hover:text-accent narrow:w-9.5 phone:w-11"
           href="#home"
           aria-label="Back to top"
         >

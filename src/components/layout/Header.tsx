@@ -24,10 +24,10 @@ export function Header() {
   }, []);
 
   return (
-    <header className="sticky top-0 z-[70] flex h-[66px] items-center justify-between gap-5 border-b border-line bg-[#090909f5] px-gutter narrow:h-[60px] phone:h-14 phone:gap-3">
+    <header className="sticky top-0 z-70 flex h-16.5 items-center justify-between gap-5 border-b border-line bg-[#090909f5] px-gutter narrow:h-15 phone:h-14 phone:gap-3">
       <Wordmark ariaLabel="Andre Saftari, home" />
       <nav
-        className="ml-[7%] flex gap-8 tablet:ml-0 tablet:gap-[25px] narrow:gap-5 phone:hidden"
+        className="ml-[7%] flex gap-8 tablet:ml-0 tablet:gap-6.25 narrow:gap-5 phone:hidden"
         aria-label="Main navigation"
       >
         {desktopNav.map(([id, label]) => (
@@ -35,9 +35,9 @@ export function Header() {
             key={id}
             href={`#${id}`}
             className={cn(
-              "relative flex min-h-11 items-center text-[12px] transition-colors duration-[250ms] hover:text-ink narrow:text-[11px]",
+              "relative flex min-h-11 items-center text-[12px] transition-colors duration-250 hover:text-ink narrow:text-[11px]",
               active === id
-                ? "text-ink before:absolute before:-left-[11px] before:size-1 before:rounded-full before:bg-accent"
+                ? "text-ink before:absolute before:-left-2.75 before:size-1 before:rounded-full before:bg-accent"
                 : "text-muted",
             )}
           >
@@ -45,10 +45,10 @@ export function Header() {
           </a>
         ))}
       </nav>
-      <div className="flex items-center gap-6 tablet:gap-5 narrow:gap-[10px] phone:gap-[13px]">
+      <div className="flex items-center gap-6 tablet:gap-5 narrow:gap-2.5 phone:gap-3.25">
         <button
           type="button"
-          className="flex min-h-11 items-center gap-[7px] text-[10px] text-muted hover:text-ink phone:min-w-[72px] phone:text-[9px]"
+          className="flex min-h-11 items-center gap-1.75 text-[10px] text-muted hover:text-ink phone:min-w-18 phone:text-[9px]"
           onClick={toggle}
           aria-label={enabled ? "Pause animations" : "Enable animations"}
           aria-pressed={!enabled}

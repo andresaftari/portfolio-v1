@@ -6,7 +6,7 @@ export const sectionWrap =
 export const eyebrow = "font-semibold leading-normal tracking-[0.055em]";
 
 export const textLinkClass =
-  "inline-flex min-h-11 items-center justify-between gap-8 whitespace-nowrap text-[11px] hover:text-accent phone:gap-3 phone:text-[9px] [&>svg]:transition-transform [&>svg]:duration-300 hover:[&>svg]:translate-x-[5px] phone:[&>svg]:w-[18px]";
+  "inline-flex min-h-11 items-center justify-between gap-8 whitespace-nowrap text-[11px] hover:text-accent phone:gap-3 phone:text-[9px] [&>svg]:transition-transform [&>svg]:duration-300 hover:[&>svg]:translate-x-1.25 phone:[&>svg]:w-4.5";
 
 export const outlineButtonClass =
-  "inline-flex min-h-11 items-center justify-center gap-[22px] whitespace-nowrap border border-[#493438] px-[18px] py-3 text-[11px] transition-colors duration-[250ms] hover:border-accent hover:bg-[#251216]";
+  "inline-flex min-h-11 items-center justify-center gap-5.5 whitespace-nowrap border border-[#493438] px-4.5 py-3 text-[11px] transition-colors duration-250 hover:border-accent hover:bg-[#251216]";

@@ -21,7 +21,7 @@ export function RenderControls({
   onShot,
 }: RenderControlsProps) {
   return (
-    <div className="flex items-center justify-between gap-[10px] border-y border-line px-5 py-3 phone:flex-wrap phone:px-3 phone:py-[10px]">
+    <div className="flex items-center justify-between gap-2.5 border-y border-line px-5 py-3 phone:flex-wrap phone:px-3 phone:py-2.5">
       <fieldset
         className="flex gap-2 phone:w-full phone:flex-wrap phone:gap-1.5"
         aria-label="Render stage"
@@ -31,7 +31,7 @@ export function RenderControls({
             type="button"
             key={mode}
             className={cn(
-              "min-h-11 border px-4 py-[10px] text-[11px] phone:flex-[1_1_26%] phone:px-3 phone:text-[10px]",
+              "min-h-11 border px-4 py-2.5 text-[11px] phone:flex-[1_1_26%] phone:px-3 phone:text-[10px]",
               activeMode === mode
                 ? "border-accent bg-button-red"
                 : "border-line",
