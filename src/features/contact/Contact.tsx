@@ -1,6 +1,7 @@
 "use client";
 
-import { ArrowUpRight, Linkedin, Mail, MapPin, Phone } from "lucide-react";
+import { ArrowUpRight, Mail, MapPin, Phone } from "lucide-react";
+import { LinkedinIcon } from "@/components/ui/LinkedinIcon";
 import { Magnetic } from "@/components/ui/Magnetic";
 import { Reveal } from "@/components/ui/Reveal";
 import { eyebrow, sectionWrap } from "@/components/ui/styles";
@@ -68,7 +69,7 @@ export function Contact() {
             target="_blank"
             rel="noopener noreferrer"
           >
-            <Linkedin className={linkIcon} />
+            <LinkedinIcon className={linkIcon} />
             <span className={linkText}>
               <small className={linkLabel}>LINKEDIN</small>Andre Saftari
             </span>

@@ -1,5 +1,6 @@
-import { ArrowUpRight, Linkedin } from "lucide-react";
+import { ArrowUpRight } from "lucide-react";
 import { cacheLife } from "next/cache";
+import { LinkedinIcon } from "@/components/ui/LinkedinIcon";
 import { LINKEDIN_URL } from "@/constants/profile";
 import { Wordmark } from "./Wordmark";
 
@@ -22,7 +23,7 @@ export async function Footer() {
           rel="noopener noreferrer"
           aria-label="Andre Saftari on LinkedIn"
         >
-          <Linkedin size={17} />
+          <LinkedinIcon size={17} />
         </a>
         <a
           className="flex h-11 w-11 items-center justify-center hover:text-accent narrow:w-[38px] phone:w-11"
