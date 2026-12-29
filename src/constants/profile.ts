@@ -26,22 +26,28 @@ export const mobileNav: [string, string][] = [
 
 export const experiences: Experience[] = [
   {
-    date: "PRESENT",
-    title: "Software Developer",
-    place: "Remote-first, AI-first company",
-    text: "Building front-end web products with React and Next.js and mobile apps with Flutter and React Native/Expo, for international clients across the US, UK, Italy and the EU, within a team of about 15 developers.",
+    date: "05/2024 - PRESENT",
+    title: "Software Engineer",
+    place: "Going Macro SRL · Como, Italy (Remote)",
+    text: "Developing and deploying iOS and Android apps and progressive web apps as a freelance developer through Cerulean Studio, Going Macro's software house, with front-end and back-end teams across its partners worldwide.",
   },
   {
-    date: "PRESENT",
-    title: "WordPress Workstream Lead",
-    place: "Lead / supervisor",
-    text: "Leading and supervising a WordPress-related workstream alongside the core web and mobile work.",
+    date: "08/2023 - 05/2024",
+    title: "Founding Team Member",
+    place: "Ecodify.id · Indonesia",
+    text: "Part of the pioneering team that built the Ecodify.id startup with colleagues.",
   },
   {
-    date: "ONGOING",
-    title: "Independent Product Builder",
-    place: "Side projects",
-    text: "Building my own products with the Indonesian market in mind, including a privacy-first iOS budgeting app and an AI-powered beauty and fashion app.",
+    date: "10/2021 - 05/2024",
+    title: "Flutter Mobile Developer",
+    place: "Telkom University · Bandung, Indonesia",
+    text: "Contract front-end mobile developer on MyTel-U Mobile, the university super app for iOS and Android. Researched new features and implemented new UI for upcoming releases.",
+  },
+  {
+    date: "03/2022 - 11/2022",
+    title: "iOS Mobile Developer",
+    place: "Telkom University · Bandung, Indonesia",
+    text: "Developed the iOS front end of MyTel-U Mobile, designed for easy access by employees, lecturers and students.",
   },
 ];
 
