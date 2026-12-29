@@ -16,24 +16,30 @@ export function FocusPanel() {
     <Reveal className="pb-8.5 pr-8.75 pt-7.25 tablet:pr-5.5 narrow:pb-6.25 phone:py-6 phone:pr-0">
       <h3 className={panelHeading}>FOCUS & SKILLS</h3>
       <p className={labelClass}>FOCUS</p>
+
       <div className={rowClass}>
-        <strong className="font-semibold">Software Developer</strong>
+        <strong className="font-semibold">Software Engineer</strong>
         <span className="text-[10px] text-accent">Remote</span>
+        
         <p className={rowText}>
-          Remote-first, AI-first company with about 15 developers.
+          Going Macro SRL, through its software house Cerulean Studio.
         </p>
       </div>
-      <div className={rowClass}>
-        <strong className="font-semibold">Front-end Web</strong>
-        <p className={rowText}>React · Next.js</p>
-      </div>
+
       <div className={rowClass}>
         <strong className="font-semibold">Mobile</strong>
-        <p className={rowText}>Flutter · React Native · Expo</p>
+        <p className={rowText}>Flutter · iOS · Android · PWA</p>
       </div>
+
+      <div className={rowClass}>
+        <strong className="font-semibold">Back-End</strong>
+        <p className={rowText}>ExpressJS · NestJS</p>
+      </div>
+      
       <p className={cn(labelClass, "mb-3.5 mt-6 phone:mt-5.25")}>
         TECH TOOLKIT
       </p>
+      
       <div className="flex flex-wrap gap-1.75 phone:gap-1.5">
         {skills.map((skill) => (
           <span
@@ -44,6 +50,7 @@ export function FocusPanel() {
           </span>
         ))}
       </div>
+      
       <div className="mt-6 flex gap-3.5 phone:mt-5 phone:gap-4.5">
         {software.map(([file, name]) => (
           <Image

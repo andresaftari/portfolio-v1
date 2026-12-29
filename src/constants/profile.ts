@@ -90,15 +90,24 @@ export const processSteps: ProcessStep[] = [
 ];
 
 /** Tool icons shown under the skills, as [file name in `public/Asset/svg`, label]. */
-export const software: [string, string][] = [];
+export const software: [string, string][] = [
+  ["flutter", "Flutter"],
+  ["swift", "Swift"],
+  ["android", "Android"],
+  ["express", "Express"],
+  ["nestjs", "NestJS"],
+];
 
 export const skills: string[] = [
-  "React",
-  "Next.js",
   "Flutter",
-  "React Native / Expo",
-  "WordPress",
-  "Front-end Development",
-  "Mobile Development",
-  "AI-assisted Development",
+  "iOS (Native)",
+  "Android (Native)",
+  "Multiplatform Apps",
+  "Progressive Web Apps",
+  "ExpressJS",
+  "NestJS",
+  "IoT",
+  "Machine Learning",
+  "Data Science",
+  "Photography & Videography",
 ];
