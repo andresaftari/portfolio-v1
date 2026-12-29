@@ -20,14 +20,14 @@ export function SectionHeading({
     <Reveal
       className={cn(
         "flex items-end justify-between gap-7 phone:gap-3",
-        compact ? "mb-[34px] phone:mb-[22px]" : "mb-[22px] phone:mb-[19px]",
+        compact ? "mb-8.5 phone:mb-5.5" : "mb-5.5 phone:mb-4.75",
       )}
     >
       <div>
         <span
           className={cn(
             eyebrow,
-            "mb-3 block text-[11px] text-muted wide:text-[12px] phone:mb-[9px] phone:text-[8px]",
+            "mb-3 block text-[11px] text-muted wide:text-[12px] phone:mb-2.25 phone:text-[8px]",
           )}
         >
           {label}
@@ -36,7 +36,7 @@ export function SectionHeading({
           className={cn(
             "font-semibold tracking-[-0.06em] leading-[1.2] phone:tracking-[-0.045em] phone:leading-[1.3]",
             compact
-              ? "text-[clamp(20px,2.1vw,31px)] narrow:text-[23px] phone:max-w-[260px] phone:text-[18px]"
+              ? "text-[clamp(20px,2.1vw,31px)] narrow:text-[23px] phone:max-w-65 phone:text-[18px]"
               : "text-[clamp(21px,2.35vw,37px)] narrow:text-[24px] phone:text-[20px]",
           )}
         >

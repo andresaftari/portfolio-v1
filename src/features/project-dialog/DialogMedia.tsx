@@ -26,27 +26,29 @@ export function DialogMedia({ project, info }: DialogMediaProps) {
   // biome-ignore lint/correctness/useExhaustiveDependencies: retried is a restart trigger
   useEffect(() => {
     if (!isVideo) return;
+
     const timer = setTimeout(() => {
       if (!loaded) setFailed(true);
     }, VIDEO_TIMEOUT_MS);
+
     return () => clearTimeout(timer);
   }, [loaded, retried, isVideo]);
 
   return (
     <div
       className={cn(
-        "relative isolate aspect-video min-w-0 bg-[#050505] phone:aspect-[4/3]",
+        "relative isolate aspect-video min-w-0 bg-[#050505] phone:aspect-4/3",
         !isVideo && "max-h-[60dvh]",
       )}
     >
       {isVideo ? (
         <>
           {!loaded && (
-            <output className="absolute inset-0 z-[1] flex flex-col items-center justify-center gap-[14px] p-[25px] text-center text-[12px] text-muted">
+            <output className="absolute inset-0 z-1 flex flex-col items-center justify-center gap-3.5 p-6.25 text-center text-[12px] text-muted">
               {failed ? (
                 <>
                   <p>
-                    The preview couldn’t be loaded. Open the original source to
+                    The preview couldn't be loaded. Open the original source to
                     view it.
                   </p>
                   <button
@@ -65,7 +67,7 @@ export function DialogMedia({ project, info }: DialogMediaProps) {
                 <>
                   <span
                     className={cn(
-                      "block size-[25px] rounded-full border border-[#4c222a] border-t-accent",
+                      "block size-6.25 rounded-full border border-[#4c222a] border-t-accent",
                       enabled ? "animate-spin" : "animate-none",
                     )}
                   />
@@ -76,7 +78,7 @@ export function DialogMedia({ project, info }: DialogMediaProps) {
           )}
           <iframe
             key={`${embedMedia}-${retried}`}
-            className="absolute inset-0 z-[2] size-full border-0"
+            className="absolute inset-0 z-2 size-full border-0"
             src={
               embedType === "youtube"
                 ? `https://www.youtube-nocookie.com/embed/${embedMedia}?autoplay=1&rel=0`

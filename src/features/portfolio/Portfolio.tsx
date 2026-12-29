@@ -51,7 +51,7 @@ export function Portfolio() {
   return (
     <section
       id="portfolio"
-      className={cn(sectionWrap, "py-[58px] narrow:py-[38px] phone:py-[30px]")}
+      className={cn(sectionWrap, "py-14.5 narrow:py-9.5 phone:py-7.5")}
     >
       <SectionHeading
         label="01 / SELECTED WORK"
@@ -83,7 +83,7 @@ export function Portfolio() {
         }}
       />
       <motion.div
-        className="relative grid grid-cols-3 gap-x-[22px] gap-y-7 narrow:gap-x-[15px] narrow:gap-y-5 phone:grid-cols-2 phone:gap-x-3 phone:gap-y-[19px]"
+        className="relative grid grid-cols-3 gap-x-5.5 gap-y-7 narrow:gap-x-3.75 narrow:gap-y-5 phone:grid-cols-2 phone:gap-x-3 phone:gap-y-4.75"
         layout
       >
         <AnimatePresence mode="popLayout">
@@ -98,7 +98,7 @@ export function Portfolio() {
         </AnimatePresence>
       </motion.div>
       {visible.length === 0 && (
-        <div className="px-5 py-[55px] text-center">
+        <div className="px-5 py-13.75 text-center">
           <p className="text-[14px] text-muted">No projects for “{query}”.</p>
           <button
             type="button"
@@ -113,7 +113,7 @@ export function Portfolio() {
         </div>
       )}
       {expanded && results.length > limit && (
-        <div className="mt-[30px] flex items-center justify-center gap-5 phone:mt-6 phone:flex-col phone:gap-[10px]">
+        <div className="mt-7.5 flex items-center justify-center gap-5 phone:mt-6 phone:flex-col phone:gap-2.5">
           <button
             type="button"
             className={cn(outlineButtonClass, "phone:w-full")}
@@ -121,6 +121,7 @@ export function Portfolio() {
           >
             Show more projects <Plus size={16} />
           </button>
+
           <span className="text-[10px] text-muted">
             {visible.length} of {results.length} projects
           </span>

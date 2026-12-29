@@ -1,5 +1,4 @@
 export type ProjectType = "youtube" | "drive" | "render" | "image" | "website";
-
 export type RenderMode = "layout" | "solid" | "material" | "lighting" | "final";
 
 export interface RenderShot {

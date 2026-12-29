@@ -12,20 +12,24 @@ export function useDialogBehavior(
   useEffect(() => {
     const previous = document.activeElement as HTMLElement | null;
     const oldOverflow = document.body.style.overflow;
+
     document.body.style.overflow = "hidden";
     ref.current?.focus();
 
     const listener = (e: KeyboardEvent): void => {
       if (e.key === "Escape") onClose();
       if (e.key !== "Tab" || !ref.current) return;
+
       const nodes = [
         ...ref.current.querySelectorAll<HTMLElement>(FOCUSABLE),
       ].filter(
         (n) => !(n as HTMLButtonElement).disabled && n.getClientRects().length,
       );
+
       const first = nodes[0];
       const last = nodes.at(-1);
       const current = document.activeElement;
+
       if (e.shiftKey && (current === first || current === ref.current)) {
         e.preventDefault();
         last?.focus();
@@ -36,6 +40,7 @@ export function useDialogBehavior(
     };
 
     window.addEventListener("keydown", listener);
+
     return () => {
       document.body.style.overflow = oldOverflow;
       window.removeEventListener("keydown", listener);

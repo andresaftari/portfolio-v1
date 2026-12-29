@@ -9,8 +9,10 @@ export function Magnetic({
   ...props
 }: HTMLMotionProps<"a">) {
   const enabled = useMotionEnabled();
+
   const x = useSpring(0, { stiffness: 220, damping: 20 });
   const y = useSpring(0, { stiffness: 220, damping: 20 });
+
   return (
     <motion.a
       className={className}

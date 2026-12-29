@@ -19,16 +19,19 @@ function projectTypeLabel(project: Project): string {
   if (project.type === "youtube" || project.type === "drive")
     return "DEMO / VIDEO";
   if (project.type === "website") return "WEBSITE";
+
   return "SCREENSHOT";
 }
 
 export function ProjectCard({ project, index, onOpen }: ProjectCardProps) {
   const enabled = useMotionEnabled();
   const ref = useRef<HTMLElement>(null);
+
   const { scrollYProgress } = useScroll({
     target: ref,
     offset: ["start end", "end start"],
   });
+
   const y = useTransform(scrollYProgress, [0, 1], [-12, 12]);
   const video = project.type === "youtube" || project.type === "drive";
 
@@ -63,41 +66,47 @@ export function ProjectCard({ project, index, onOpen }: ProjectCardProps) {
             className="size-full transition-transform duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover/open:scale-[1.055]"
           />
         </motion.div>
-        <span className="absolute left-[15px] top-[15px] z-[2] bg-[#090909b3] px-[7px] py-[5px] text-[9px] text-[#ddd] tablet:text-[8px] narrow:left-[10px] narrow:top-[10px] phone:left-2 phone:top-2 phone:px-[5px] phone:py-1">
+
+        <span className="absolute left-3.75 top-3.75 z-2 bg-[#090909b3] px-1.75 py-1.25 text-[9px] text-[#ddd] tablet:text-[8px] narrow:left-2.5 narrow:top-2.5 phone:left-2 phone:top-2 phone:px-1.25 phone:py-1">
           {projectTypeLabel(project)}
         </span>
-        <span className="absolute left-1/2 top-1/2 flex size-[52px] -translate-x-1/2 -translate-y-[40%] items-center justify-center rounded-full border border-[#ffffff65] bg-[#090909d9] opacity-0 transition-[opacity,translate] [transition-duration:0.3s,0.4s] group-hover/open:-translate-y-1/2 group-hover/open:opacity-100 group-focus-visible/open:-translate-y-1/2 group-focus-visible/open:opacity-100 touch:-translate-y-1/2 touch:opacity-100 phone:size-[34px] phone:-translate-y-1/2 phone:opacity-100 phone:group-first/card:size-11 phone:[&>svg]:w-[14px]">
+
+        <span className="absolute left-1/2 top-1/2 flex size-13 -translate-x-1/2 translate-y-[-40%] items-center justify-center rounded-full border border-[#ffffff65] bg-[#090909d9] opacity-0 transition-[opacity,translate] duration-[0.3s,0.4s] group-hover/open:-translate-y-1/2 group-hover/open:opacity-100 group-focus-visible/open:-translate-y-1/2 group-focus-visible/open:opacity-100 touch:-translate-y-1/2 touch:opacity-100 phone:size-8.5 phone:-translate-y-1/2 phone:opacity-100 phone:group-first/card:size-11 phone:[&>svg]:w-3.5">
           {video ? (
             <Play fill="currentColor" size={18} />
           ) : (
             <ArrowUpRight size={22} />
           )}
         </span>
+
         <span
-          className="pointer-events-none absolute inset-[9px] border border-[#ffffff12] phone:inset-[6px]"
+          className="pointer-events-none absolute inset-2.25 border border-[#ffffff12] phone:inset-1.5"
           aria-hidden="true"
         />
       </button>
       <button
         type="button"
-        className="group/cap flex min-h-[78px] w-full items-center gap-[14px] border-b border-line text-left narrow:min-h-[70px] narrow:gap-2 phone:min-h-[60px] phone:gap-[9px] phone:group-first/card:min-h-[68px]"
+        className="group/cap flex min-h-19.5 w-full items-center gap-3.5 border-b border-line text-left narrow:min-h-17.5 narrow:gap-2 phone:min-h-15 phone:gap-2.25 phone:group-first/card:min-h-17"
         onClick={() => onOpen(project)}
       >
-        <span className="min-w-[29px] font-display text-[32px] font-normal leading-none text-accent narrow:min-w-[23px] narrow:text-[28px] phone:min-w-[21px] phone:text-[26px]">
+        <span className="min-w-7.25 font-display text-[32px] font-normal leading-none text-accent narrow:min-w-5.75 narrow:text-[28px] phone:min-w-5.25 phone:text-[26px]">
           {String(index + 1).padStart(2, "0")}
         </span>
+
         <span className="min-w-0 flex-1">
           <h3 className="overflow-hidden text-ellipsis whitespace-nowrap text-[13px] font-bold uppercase leading-[1.4] tablet:text-[11px] phone:text-[10px] phone:leading-normal phone:group-first/card:text-[12px]">
             {project.title}
           </h3>
-          <span className="mt-[5px] block text-[10px] uppercase text-muted phone:mt-1 phone:text-[9px]">
+
+          <span className="mt-1.25 block text-[10px] uppercase text-muted phone:mt-1 phone:text-[9px]">
             {project.category}
             {project.year ? ` / ${project.year}` : ""}
           </span>
         </span>
+
         <ArrowUpRight
           size={20}
-          className="text-muted transition-transform duration-300 group-hover/cap:-translate-y-[3px] group-hover/cap:translate-x-[3px] group-hover/cap:text-accent narrow:w-[15px] phone:w-[13px]"
+          className="text-muted transition-transform duration-300 group-hover/cap:-translate-y-0.75 group-hover/cap:translate-x-0.75 group-hover/cap:text-accent narrow:w-3.75 phone:w-3.25"
         />
       </button>
     </motion.article>

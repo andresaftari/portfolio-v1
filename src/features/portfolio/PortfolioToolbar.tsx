@@ -21,9 +21,9 @@ export function PortfolioToolbar({
   onQuery,
 }: PortfolioToolbarProps) {
   return (
-    <Reveal className="mb-[25px] flex items-center justify-between gap-5 border-y border-line tablet:flex-wrap tablet:gap-0 phone:mb-5">
+    <Reveal className="mb-6.25 flex items-center justify-between gap-5 border-y border-line tablet:flex-wrap tablet:gap-0 phone:mb-5">
       <fieldset
-        className="flex min-w-0 gap-5 overflow-x-auto [scrollbar-width:none] tablet:w-full tablet:justify-between tablet:gap-[15px] phone:justify-start phone:gap-[22px] [&::-webkit-scrollbar]:hidden"
+        className="flex min-w-0 gap-5 overflow-x-auto scrollbar-none tablet:w-full tablet:justify-between tablet:gap-3.75 phone:justify-start phone:gap-5.5 [&::-webkit-scrollbar]:hidden"
         aria-label="Project categories"
       >
         {categories.map((c) => (
@@ -31,7 +31,7 @@ export function PortfolioToolbar({
             type="button"
             key={c}
             className={cn(
-              "relative min-h-12 min-w-11 shrink-0 px-[3px] text-[12px] transition-colors duration-200 hover:text-ink tablet:text-[11px] phone:min-h-[46px]",
+              "relative min-h-12 min-w-11 shrink-0 px-0.75 text-[12px] transition-colors duration-200 hover:text-ink tablet:text-[11px] phone:min-h-11.5",
               c === category ? "text-ink" : "text-muted",
             )}
             aria-pressed={category === c}
@@ -47,9 +47,11 @@ export function PortfolioToolbar({
           </button>
         ))}
       </fieldset>
-      <label className="flex max-w-[165px] items-center gap-[9px] text-muted tablet:w-full tablet:max-w-none tablet:border-t tablet:border-line phone:min-h-11">
+
+      <label className="flex max-w-41.25 items-center gap-2.25 text-muted tablet:w-full tablet:max-w-none tablet:border-t tablet:border-line phone:min-h-11">
         <Search size={15} />
         <span className="shrink-0 text-[10px] text-muted">Search</span>
+
         <input
           className="min-h-11 w-full min-w-0 border-0 bg-transparent px-0.5 py-px text-[12px] text-ink placeholder:text-muted"
           aria-label="Search projects"

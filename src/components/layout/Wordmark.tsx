@@ -16,7 +16,7 @@ export function Wordmark({ variant = "header", ariaLabel }: WordmarkProps) {
       aria-label={ariaLabel}
     >
       ANDRE
-      <span className="ml-[3px] mt-[9px] self-start text-[12px] text-accent">
+      <span className="ml-0.75 mt-2.25 self-start text-[12px] text-accent">
         ®
       </span>
     </a>
