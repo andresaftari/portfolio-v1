@@ -26,9 +26,11 @@ export function DialogMedia({ project, info }: DialogMediaProps) {
   // biome-ignore lint/correctness/useExhaustiveDependencies: retried is a restart trigger
   useEffect(() => {
     if (!isVideo) return;
+
     const timer = setTimeout(() => {
       if (!loaded) setFailed(true);
     }, VIDEO_TIMEOUT_MS);
+
     return () => clearTimeout(timer);
   }, [loaded, retried, isVideo]);
 
@@ -46,7 +48,7 @@ export function DialogMedia({ project, info }: DialogMediaProps) {
               {failed ? (
                 <>
                   <p>
-                    The preview couldn’t be loaded. Open the original source to
+                    The preview couldn't be loaded. Open the original source to
                     view it.
                   </p>
                   <button
