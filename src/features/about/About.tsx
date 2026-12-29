@@ -32,7 +32,7 @@ export function About() {
           >
             02 / BEHIND THE CODE
           </span>
-          
+
           <h2 className="font-display text-[clamp(27px,3.55vw,55px)] font-normal leading-[1.17] tracking-[-0.01em] narrow:text-[29px] phone:text-[32px] phone:leading-[1.14] tiny:text-[28px]">
             CODE THAT WORKS.
             <br />

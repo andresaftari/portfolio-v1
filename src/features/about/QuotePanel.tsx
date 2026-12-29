@@ -12,7 +12,6 @@ export function QuotePanel() {
         <br className="narrow:hidden" />
         to clean code,
         <br className="narrow:hidden" />
-
         <em className="not-italic text-[#ffa4ac] narrow:block">
           to a product
           <br className="narrow:hidden" />

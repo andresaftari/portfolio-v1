@@ -32,12 +32,12 @@ export function ProcessPanel({ progress }: { progress: MotionValue<number> }) {
             </span>
 
             <span className="relative mt-1.25 size-3.5 rounded-full border border-accent bg-ground after:absolute after:inset-1 after:rounded-full after:bg-accent" />
-            
+
             <div>
               <h4 className="mb-1 text-[12px] font-bold leading-normal">
                 {title}
               </h4>
-              
+
               <p className="max-w-65 text-[12px] leading-[1.65] text-muted tablet:text-[11px] phone:max-w-none phone:text-[12px] phone:leading-[1.7]">
                 {text}
               </p>

@@ -59,7 +59,7 @@ export function ExperienceRow({
           />
         )}
       </button>
-      
+
       <AnimatePresence initial={false}>
         {open && (
           <motion.div

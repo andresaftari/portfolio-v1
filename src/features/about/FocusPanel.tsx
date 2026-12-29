@@ -20,7 +20,7 @@ export function FocusPanel() {
       <div className={rowClass}>
         <strong className="font-semibold">Software Engineer</strong>
         <span className="text-[10px] text-accent">Remote</span>
-        
+
         <p className={rowText}>
           Going Macro SRL, through its software house Cerulean Studio.
         </p>
@@ -35,11 +35,11 @@ export function FocusPanel() {
         <strong className="font-semibold">Back-End</strong>
         <p className={rowText}>ExpressJS · NestJS</p>
       </div>
-      
+
       <p className={cn(labelClass, "mb-3.5 mt-6 phone:mt-5.25")}>
         TECH TOOLKIT
       </p>
-      
+
       <div className="flex flex-wrap gap-1.75 phone:gap-1.5">
         {skills.map((skill) => (
           <span
@@ -50,7 +50,7 @@ export function FocusPanel() {
           </span>
         ))}
       </div>
-      
+
       <div className="mt-6 flex gap-3.5 phone:mt-5 phone:gap-4.5">
         {software.map(([file, name]) => (
           <Image

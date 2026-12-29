@@ -121,7 +121,7 @@ export function Portfolio() {
           >
             Show more projects <Plus size={16} />
           </button>
-          
+
           <span className="text-[10px] text-muted">
             {visible.length} of {results.length} projects
           </span>

@@ -26,7 +26,7 @@ export function SideProjects() {
         <br className="phone:hidden" />
         <span className="text-accent phone:ml-2">BIG IDEAS.</span>
       </h3>
-      
+
       <div className="phone:grid phone:grid-cols-2 phone:gap-x-4.5 tiny:gap-x-3.25">
         {sideProjects.map((side, i) => (
           <button
@@ -38,14 +38,14 @@ export function SideProjects() {
             <span className="text-[10px] text-accent phone:text-[8px]">
               {String(i + 1).padStart(2, "0")}
             </span>
-      
+
             <span className="flex-1">
               {side.title}
               <small className="mt-1 block text-[10px] text-muted">
                 {side.year}
               </small>
             </span>
-      
+
             <ArrowUpRight
               size={19}
               className="text-muted transition-transform duration-250 group-hover:-translate-y-0.75 group-hover:translate-x-0.75 group-hover:text-accent phone:w-3.5"
